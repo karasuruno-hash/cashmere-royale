@@ -11,9 +11,9 @@ export const site = {
     fullName: "Cashmere Royale Cattery",
     breed: "British Longhair",
     focus: "Golden British Longhair",
-    /** Original logo files. Never edit these images. */
+    /** Logo: the original files stay untouched in public/images (logo-cashmere-royale*.png). */
     logo: {
-      full: "/images/logo-cashmere-royale-trim.png",
+      full: "/images/logo-cashmere-royale-clear.webp", // original artwork; only the paper background made transparent
       width: 1110,
       height: 710,
     },

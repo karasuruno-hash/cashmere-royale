@@ -227,13 +227,7 @@ h3 {
   display: block;
 }
 
-/* The logo file carries its own ivory paper tone; "darken" lets the cream
-   ground show through it without touching a single pixel of the artwork. */
-.site-header__logo img,
-.site-footer__logo img,
-.hero-logo img {
-  mix-blend-mode: darken;
-}
+/* The logo image has a transparent background, so it sits cleanly on any ground. */
 
 .site-header__logo img {
   width: 150px;
@@ -427,13 +421,15 @@ h3 {
 }
 
 /* Home page: the hero carries the large logo, the header shows it after scrolling. */
+/* Fade on the image itself, never on its wrapper: an ancestor with opacity
+   below 1 would show the logo's paper tone as a pale box while it fades. */
 .has-hero-logo:not(.is-compact) .site-header__logo {
   visibility: hidden;
-  opacity: 0;
 }
 
 .has-hero-logo:not(.is-compact) .site-header__logo img {
   width: 0;
+  opacity: 0;
 }
 
 .has-hero-logo:not(.is-compact) .site-header__inner {
@@ -441,7 +437,11 @@ h3 {
 }
 
 .site-header__logo {
-  transition: opacity 0.5s var(--ease), visibility 0.5s;
+  transition: visibility 0.5s;
+}
+
+.site-header__logo img {
+  transition: width 0.4s var(--ease), opacity 0.5s var(--ease);
 }
 
 .hero {
@@ -1055,7 +1055,6 @@ h3 {
 
 .portrait-logo img {
   width: min(74vw, 380px);
-  mix-blend-mode: darken;
 }
 
 .rule--center {
@@ -1502,7 +1501,11 @@ h3 {
 
 @media (min-width: 900px) {
   .site-nav {
-    font-size: 0.8rem;
+    font-size: clamp(0.92rem, 1.1vw, 1.05rem);
+  }
+
+  .lang-switch {
+    font-size: 0.95rem;
   }
 
   .hero__highlights {
