@@ -1905,3 +1905,59 @@ h3 {
     mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.15) 12.6%, #000 42%);
   }
 }
+
+/* Phone start screen, like the brand book cover: logo on top, Dion below,
+   then tagline, facts and the link. Desktop keeps its side-by-side layout. */
+@media (max-width: 899px) {
+  .hero {
+    padding-top: 64px;
+  }
+
+  .hero__text {
+    display: contents;
+  }
+
+  .hero-logo {
+    order: 0;
+    align-self: center;
+    margin: clamp(1.25rem, 6vw, 2.25rem) 0 0;
+  }
+
+  .hero-logo img {
+    width: min(76vw, 340px);
+  }
+
+  .hero__image {
+    order: 1;
+    margin-top: -0.5rem;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.2) 5%, rgba(0, 0, 0, 0.55) 10%, rgba(0, 0, 0, 0.85) 15%, #000 21%, #000 70%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.2) 5%, rgba(0, 0, 0, 0.55) 10%, rgba(0, 0, 0, 0.85) 15%, #000 21%, #000 70%, transparent 100%);
+  }
+
+  .hero__image img {
+    height: min(100vw, 520px);
+    object-position: 60% 30%;
+  }
+
+  .hero__tagline,
+  .hero__highlights,
+  .hero__cta {
+    align-self: center;
+    text-align: center;
+  }
+
+  .hero__tagline {
+    order: 2;
+    margin: -1rem var(--gutter) 1.2rem;
+  }
+
+  .hero__highlights {
+    order: 3;
+    max-width: calc(100% - 2 * var(--gutter) + 2rem);
+  }
+
+  .hero__cta {
+    order: 4;
+    margin-bottom: 3.5rem;
+  }
+}
