@@ -1885,3 +1885,20 @@ h3 {
   letter-spacing: 0.26em;
   color: var(--gold-text);
 }
+
+/* Hero fade as a mask on the frame (not an overlay), so no hairline can show at the photo's edge. */
+.hero__image::after {
+  display: none;
+}
+
+.hero__image {
+  -webkit-mask-image: linear-gradient(to bottom, #000 66%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 66%, transparent 100%);
+}
+
+@media (min-width: 900px) {
+  .hero__image {
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.15) 12.6%, #000 42%);
+    mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.15) 12.6%, #000 42%);
+  }
+}
