@@ -13,7 +13,7 @@ export const site = {
     focus: "Golden British Longhair",
     /** Logo: the original files stay untouched in public/images (logo-cashmere-royale*.png). */
     logo: {
-      full: "/images/logo-cashmere-royale-clear.webp", // original artwork; only the paper background made transparent
+      full: "/images/logo-cashmere-royale-red.webp", // colour test: crest in royal red, lettering unchanged
       width: 1110,
       height: 710,
     },
