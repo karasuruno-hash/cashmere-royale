@@ -1975,3 +1975,20 @@ h3 {
     mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.25) 6%, rgba(0, 0, 0, 0.65) 12%, #000 20%, #000 78%, transparent 100%);
   }
 }
+
+/* Phone start screen: tagline, facts and link sit higher, over the soft end of the photo. */
+@media (max-width: 899px) {
+  .hero__image {
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.2) 5%, rgba(0, 0, 0, 0.55) 10%, rgba(0, 0, 0, 0.85) 15%, #000 21%, #000 58%, rgba(0, 0, 0, 0.5) 76%, transparent 92%);
+    mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.2) 5%, rgba(0, 0, 0, 0.55) 10%, rgba(0, 0, 0, 0.85) 15%, #000 21%, #000 58%, rgba(0, 0, 0, 0.5) 76%, transparent 92%);
+  }
+
+  .hero__tagline {
+    position: relative;
+    margin-top: calc(-1 * clamp(4.5rem, 24vw, 7rem));
+  }
+
+  .hero__cta {
+    margin-bottom: 3rem;
+  }
+}
