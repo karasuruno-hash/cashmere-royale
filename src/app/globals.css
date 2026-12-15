@@ -2023,3 +2023,29 @@ h3 {
   }
 }
 
+
+/* Colour test "Royal Red": the red behind Dion spreads softly into the page,
+   with long, even fades instead of a visible band. */
+.hero {
+  background:
+    radial-gradient(ellipse 120% 46% at 50% 57%, rgba(107, 25, 39, 0.5) 0%, rgba(107, 25, 39, 0.22) 45%, rgba(107, 25, 39, 0) 80%),
+    var(--cream);
+}
+
+.hero__image {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.15) 6%, rgba(0, 0, 0, 0.45) 13%, rgba(0, 0, 0, 0.8) 20%, #000 27%, #000 52%, rgba(0, 0, 0, 0.6) 68%, rgba(0, 0, 0, 0.25) 82%, transparent 96%);
+  mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.15) 6%, rgba(0, 0, 0, 0.45) 13%, rgba(0, 0, 0, 0.8) 20%, #000 27%, #000 52%, rgba(0, 0, 0, 0.6) 68%, rgba(0, 0, 0, 0.25) 82%, transparent 96%);
+}
+
+@media (min-width: 900px) {
+  .hero {
+    background:
+      linear-gradient(to right, rgba(107, 25, 39, 0) 16%, rgba(107, 25, 39, 0.1) 28%, rgba(107, 25, 39, 0.35) 40%, rgba(107, 25, 39, 0.7) 52%, rgb(107, 25, 39) 64%),
+      var(--cream);
+  }
+
+  .hero__image {
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.1) 10%, rgba(0, 0, 0, 0.35) 22%, rgba(0, 0, 0, 0.7) 34%, #000 48%);
+    mask-image: linear-gradient(to right, transparent 0%, rgba(0, 0, 0, 0.1) 10%, rgba(0, 0, 0, 0.35) 22%, rgba(0, 0, 0, 0.7) 34%, #000 48%);
+  }
+}
