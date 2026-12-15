@@ -2022,3 +2022,18 @@ h3 {
       linear-gradient(to bottom, transparent 0%, #000 4%, #000 93%, transparent 100%);
   }
 }
+
+/* Phone start screen: Dion slightly larger, the photo starts lower and its top
+   fade is kept short, so both ears stand fully clear below the logo. */
+@media (max-width: 899px) {
+  .hero__image {
+    margin-top: 0.75rem;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.45) 1.5%, rgba(0, 0, 0, 0.85) 3%, #000 5%, #000 60%, rgba(0, 0, 0, 0.5) 77%, transparent 92%);
+    mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.45) 1.5%, rgba(0, 0, 0, 0.85) 3%, #000 5%, #000 60%, rgba(0, 0, 0, 0.5) 77%, transparent 92%);
+  }
+
+  .hero__image img {
+    height: min(112vw, 580px);
+    object-position: 62% 0%;
+  }
+}
