@@ -2006,3 +2006,19 @@ h3 {
     mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.6) 4%, #000 9%, #000 80%, transparent 100%);
   }
 }
+
+/* Desktop too: the Cattery photo stays whole from the top, ears included. */
+@media (min-width: 900px) {
+  .cattery__image .parallax img {
+    transform: none;
+    will-change: auto;
+    object-position: 42% 0%;
+  }
+
+  .cattery__image .parallax {
+    -webkit-mask-image: linear-gradient(to right, #000 72%, transparent 100%),
+      linear-gradient(to bottom, transparent 0%, #000 4%, #000 93%, transparent 100%);
+    mask-image: linear-gradient(to right, #000 72%, transparent 100%),
+      linear-gradient(to bottom, transparent 0%, #000 4%, #000 93%, transparent 100%);
+  }
+}
