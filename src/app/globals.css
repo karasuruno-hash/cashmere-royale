@@ -2028,7 +2028,7 @@ h3 {
    with long, even fades instead of a visible band. */
 .hero {
   background:
-    radial-gradient(ellipse 120% 46% at 50% 57%, rgba(107, 25, 39, 0.5) 0%, rgba(107, 25, 39, 0.22) 45%, rgba(107, 25, 39, 0) 80%),
+    radial-gradient(ellipse 120% 46% at 50% 57%, rgba(86, 21, 38, 0.5) 0%, rgba(86, 21, 38, 0.22) 45%, rgba(86, 21, 38, 0) 80%),
     var(--cream);
 }
 
@@ -2040,7 +2040,7 @@ h3 {
 @media (min-width: 900px) {
   .hero {
     background:
-      linear-gradient(to right, rgba(107, 25, 39, 0) 16%, rgba(107, 25, 39, 0.1) 28%, rgba(107, 25, 39, 0.35) 40%, rgba(107, 25, 39, 0.7) 52%, rgb(107, 25, 39) 64%),
+      linear-gradient(to right, rgba(86, 21, 38, 0) 16%, rgba(86, 21, 38, 0.1) 28%, rgba(86, 21, 38, 0.35) 40%, rgba(86, 21, 38, 0.7) 52%, rgb(86, 21, 38) 64%),
       var(--cream);
   }
 
