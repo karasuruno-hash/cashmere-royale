@@ -2081,3 +2081,37 @@ h3 {
     margin-bottom: 2.5rem;
   }
 }
+
+/* Phone start screen: a soft warm light behind the logo, as if lit from behind. */
+@keyframes logo-glow {
+  0%, 100% { opacity: 0.85; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.04); }
+}
+
+@media (max-width: 899px) {
+  .hero-logo {
+    position: relative;
+    isolation: isolate;
+  }
+
+  .hero-logo::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    left: 50%;
+    top: 52%;
+    width: 118%;
+    aspect-ratio: 1.9;
+    translate: -50% -50%;
+    background: radial-gradient(closest-side, rgba(255, 252, 246, 0.95) 0%, rgba(243, 228, 198, 0.5) 40%, rgba(214, 186, 132, 0.18) 68%, rgba(214, 186, 132, 0) 100%);
+    filter: blur(6px);
+    pointer-events: none;
+    animation: logo-glow 6s ease-in-out infinite;
+  }
+}
+
+@media (max-width: 899px) and (prefers-reduced-motion: reduce) {
+  .hero-logo::before {
+    animation: none;
+  }
+}
