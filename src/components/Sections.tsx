@@ -10,7 +10,7 @@ export function Hero({ t }: { t: Dictionary["hero"] }) {
     <section id="home" className="hero">
       <div className="hero__image">
         <Picture
-          name="dion-walnut"
+          name="dion-walnut-navy"
           widths={[683, 1366]}
           width={1366}
           height={1152}
