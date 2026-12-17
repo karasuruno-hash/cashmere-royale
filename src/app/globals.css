@@ -2022,3 +2022,58 @@ h3 {
       linear-gradient(to bottom, transparent 0%, #000 4%, #000 93%, transparent 100%);
   }
 }
+
+/* Phone start screen, refined: logo higher, Dion with breathing room above his ears
+   (the wall tone of the photo continues softly upwards), tagline larger and centred
+   between photo and facts, framed by fine gold rules. */
+@media (max-width: 899px) {
+  .hero-logo {
+    margin-top: 0.25rem;
+  }
+
+  .hero-logo img {
+    width: min(80vw, 350px);
+  }
+
+  .hero__image {
+    margin-top: 0.4rem;
+    padding-top: clamp(2.25rem, 11vw, 3.25rem);
+    background: linear-gradient(to right, rgb(219, 185, 164) 0%, rgb(195, 160, 137) 20%, rgb(173, 138, 117) 40%, rgb(158, 125, 105) 60%, rgb(149, 116, 95) 80%, rgb(136, 105, 86) 100%);
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.3) 5%, rgba(0, 0, 0, 0.7) 10%, #000 15%, #000 62%, rgba(0, 0, 0, 0.55) 78%, transparent 94%);
+    mask-image: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.3) 5%, rgba(0, 0, 0, 0.7) 10%, #000 15%, #000 62%, rgba(0, 0, 0, 0.55) 78%, transparent 94%);
+  }
+
+  .hero__image img {
+    height: min(98vw, 520px);
+    object-position: 58% 0%;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 1.5rem);
+    mask-image: linear-gradient(to bottom, transparent 0, #000 1.5rem);
+  }
+
+  .hero__tagline {
+    margin-top: calc(-1 * clamp(3.5rem, 18vw, 5.5rem));
+    margin-bottom: 1.1rem;
+    font-size: clamp(2.1rem, 9.4vw, 3rem);
+    white-space: nowrap;
+    letter-spacing: 0.01em;
+    text-shadow: 0 1px 18px rgba(244, 239, 231, 0.9);
+  }
+
+  .hero__tagline::after {
+    content: "";
+    display: block;
+    width: 4.5rem;
+    height: 1px;
+    margin: 0.9rem auto 0;
+    background: linear-gradient(to right, transparent, var(--gold), transparent);
+  }
+
+  .hero__highlights {
+    justify-content: center;
+  }
+
+  .hero__cta {
+    margin-top: 0;
+    margin-bottom: 2.5rem;
+  }
+}
