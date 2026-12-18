@@ -13,7 +13,7 @@ export const site = {
     focus: "Golden British Longhair",
     /** Logo: the original files stay untouched in public/images (logo-cashmere-royale*.png). */
     logo: {
-      full: "/images/logo-cashmere-royale-gold.webp", // Royal-Rot-Vorschau: Logo in Gold auf Rot (Originaldatei unverändert)
+      full: "/images/logo-cashmere-royale-red.webp", // Royal-Rot-Vorschau: Wappen in Royal-Rot, Schriftzug unverändert (Originaldatei unberührt)
       width: 1110,
       height: 710,
     },
